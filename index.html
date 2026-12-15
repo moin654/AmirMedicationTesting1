@@ -1,0 +1,1544 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AmirMeds — Your Health, Our Priority | Online Pharmacy &amp; Medicine Delivery</title>
+  <meta name="description" content="AmirMeds makes accessing your medicines easier with prescription sharing, daily pill box organization, and convenient medicine delivery in Rawalpindi and Islamabad.">
+
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-navy': '#073763',
+        'royal-navy': '#0B2850',
+        'emerald-green': '#078B45',
+        'deep-emerald': '#046A38',
+        'soft-mint': '#E8F5ED',
+        'off-white': '#F8FAF9',
+        'gold': '#C9A84C',
+        'body-text': '#354052',
+        'outline': '#D9E6D7',
+        'outline-variant': '#BDCABC',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'light-primary': '#046A38',
+        'light-on-primary': '#FFFFFF',
+        'light-secondary': '#073763',
+        'light-on-secondary': '#FFFFFF',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#0B2850',
+        'light-surface-alt': '#F8FAF9',
+        'light-on-surface-alt': '#354052',
+        'light-surface-mint': '#E8F5ED',
+        'light-on-surface-mint': '#073763',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Manrope"', 'sans-serif'],
+        'headline': ['"Manrope"', 'sans-serif'],
+        'editorial': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.75px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'editorial-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'editorial-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'card-hover': '240ms',
+        'section-reveal': '500ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+        'section-reveal': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'card-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+        'section-reveal': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Manrope:wght@600;700;800&amp;family=Playfair+Display:ital,wght@0,600;0,700;1,600&amp;display=swap" rel="stylesheet">
+
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <style>
+    [hidden] { display: none !important; }
+    .hero-glow {
+      background: radial-gradient(circle at 70% 35%, rgba(7, 139, 69, 0.12) 0%, rgba(232, 245, 237, 0.55) 45%, rgba(255, 255, 255, 0) 75%);
+    }
+    .mint-glow {
+      background: radial-gradient(circle at 20% 50%, rgba(7, 139, 69, 0.08) 0%, rgba(255, 255, 255, 0) 65%);
+    }
+    .card-hover-shadow {
+      transition: transform 240ms cubic-bezier(0.2, 0, 0, 1), box-shadow 240ms cubic-bezier(0.2, 0, 0, 1), border-color 180ms ease-out;
+    }
+    .card-hover-shadow:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 18px 36px -12px rgba(7, 139, 69, 0.18);
+    }
+    .nav-scrolled {
+      background-color: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(7, 139, 69, 0.2);
+      box-shadow: 0 8px 24px -12px rgba(11, 40, 80, 0.1);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased overflow-x-hidden">
+  <div class="min-h-[1024px] flex flex-col relative overflow-x-hidden" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- A. NAVIGATION -->
+    <header id="site-navbar" class="fixed top-0 inset-x-0 z-50 transition-colors duration-state-change border-b border-transparent">
+      <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl">
+        <div class="flex items-center justify-between h-20 gap-gutter-md">
+          <a href="#home" class="flex items-center gap-gutter-sm shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-emerald-green rounded-DEFAULT" aria-label="AmirMeds Home">
+            <img src="images/logo.png" alt="AmirMeds — Your Health, Our Priority" class="h-12 w-12 object-contain rounded-full bg-light-surface">
+            <div class="flex flex-col">
+              <span class="font-headline text-title-lg text-deep-navy leading-none">Amir<span class="text-emerald-green">Meds</span></span>
+              <span class="font-label text-label-sm text-light-on-surface-alt mt-gutter-xs">Your Health, Our Priority</span>
+            </div>
+          </a>
+
+          <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-gutter-lg">
+            <a href="#home" data-nav-link="home" class="nav-link font-label text-label-lg text-light-primary border-b-2 border-emerald-green pb-1 transition-colors duration-state-change">Home</a>
+            <a href="#about" data-nav-link="about" class="nav-link font-label text-label-lg text-light-on-surface-alt hover:text-light-primary border-b-2 border-transparent pb-1 transition-colors duration-state-change">About Us</a>
+            <a href="#services" data-nav-link="services" class="nav-link font-label text-label-lg text-light-on-surface-alt hover:text-light-primary border-b-2 border-transparent pb-1 transition-colors duration-state-change">Our Services</a>
+            <a href="#how-it-works" data-nav-link="how-it-works" class="nav-link font-label text-label-lg text-light-on-surface-alt hover:text-light-primary border-b-2 border-transparent pb-1 transition-colors duration-state-change">How It Works</a>
+            <a href="#contact" data-nav-link="contact" class="nav-link font-label text-label-lg text-light-on-surface-alt hover:text-light-primary border-b-2 border-transparent pb-1 transition-colors duration-state-change">Contact</a>
+          </nav>
+
+          <div class="flex items-center gap-gutter-sm">
+            <!-- COMPONENT: button-primary -->
+            <a href="#contact" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-deep-navy focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-green transition-colors duration-state-change shadow-sm">
+              <span data-design-text-token="label-lg">Order Medicines</span>
+            </a>
+
+            <!-- COMPONENT: button-icon -->
+            <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer" class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-mint text-light-on-surface-mint hover:bg-light-primary hover:text-light-on-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-emerald-green transition-colors duration-state-change">
+              <i data-lucide="menu" class="w-5 h-5" aria-hidden="true"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-nav-drawer" hidden class="lg:hidden bg-light-surface border-t border-outline shadow-lg">
+        <nav aria-label="Mobile Navigation" class="max-w-7xl mx-auto px-gutter-md py-gutter-lg flex flex-col gap-gutter-sm">
+          <a href="#home" class="mobile-nav-link px-gutter-md py-gutter-sm rounded-DEFAULT font-label text-label-lg text-light-on-surface hover:bg-light-surface-mint">Home</a>
+          <a href="#about" class="mobile-nav-link px-gutter-md py-gutter-sm rounded-DEFAULT font-label text-label-lg text-light-on-surface hover:bg-light-surface-mint">About Us</a>
+          <a href="#services" class="mobile-nav-link px-gutter-md py-gutter-sm rounded-DEFAULT font-label text-label-lg text-light-on-surface hover:bg-light-surface-mint">Our Services</a>
+          <a href="#how-it-works" class="mobile-nav-link px-gutter-md py-gutter-sm rounded-DEFAULT font-label text-label-lg text-light-on-surface hover:bg-light-surface-mint">How It Works</a>
+          <a href="#contact" class="mobile-nav-link px-gutter-md py-gutter-sm rounded-DEFAULT font-label text-label-lg text-light-on-surface hover:bg-light-surface-mint">Contact</a>
+          <a href="#contact" class="mobile-nav-link mt-gutter-sm inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-light-primary text-light-on-primary font-label text-label-lg">
+            <span>Order Medicines</span>
+            <i data-lucide="arrow-right" class="w-4 h-4" aria-hidden="true"></i>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- B. HERO SECTION -->
+      <section id="home" class="relative pt-28 pb-section-sm lg:pt-36 lg:pb-section-lg hero-glow overflow-hidden">
+        <!-- Subtle floating background accents (never obstructing text or buttons) -->
+        <div class="pointer-events-none select-none absolute inset-0 overflow-hidden" aria-hidden="true">
+          <div class="float-slow absolute top-24 left-8 w-16 h-16 rounded-full bg-light-surface-mint/80 blur-sm"></div>
+          <div class="float-medium absolute bottom-16 left-1/3 w-10 h-10 rounded-full border border-gold/40"></div>
+          <div class="float-slow absolute top-32 right-12 text-emerald-green/15">
+            <i data-lucide="plus" class="w-12 h-12"></i>
+          </div>
+          <div class="float-medium absolute bottom-20 right-1/4 text-deep-navy/10">
+            <i data-lucide="pill" class="w-10 h-10"></i>
+          </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl relative z-10">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+            <!-- Hero Copy -->
+            <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+              <div class="hero-eyebrow inline-flex items-center gap-gutter-sm self-start px-gutter-md py-gutter-xs rounded-full bg-light-surface-mint border border-emerald-green/25">
+                <span class="w-2 h-2 rounded-full bg-emerald-green" aria-hidden="true"></span>
+                <span class="font-label text-label-sm text-light-primary uppercase tracking-wider">YOUR HEALTH, OUR PRIORITY</span>
+              </div>
+
+              <h1 class="hero-title font-display text-display-lg-mobile md:text-display-lg text-deep-navy text-balance">
+                Healthcare Made Simpler. <span class="font-editorial italic text-emerald-green">Medicines</span> Delivered With Care.
+              </h1>
+
+              <div class="w-20 h-0.5 bg-gold rounded-full" aria-hidden="true"></div>
+
+              <p class="hero-desc font-body text-body-lg text-light-on-surface-alt max-w-prose text-pretty">
+                Your health deserves attention, convenience and care. AmirMeds makes accessing your medicines easier with prescription sharing and convenient medicine delivery.
+              </p>
+
+              <div class="hero-ctas flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+                <!-- COMPONENT: button-with-icon -->
+                <a href="#contact" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-deep-navy focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-green transition-colors duration-state-change shadow-md">
+                  <span data-design-text-token="label-lg">Order Your Medicines</span>
+                  <i data-lucide="arrow-right" class="w-4 h-4" aria-hidden="true"></i>
+                </a>
+
+                <!-- COMPONENT: button-secondary -->
+                <a href="#services" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-light-surface text-light-on-surface border border-outline-variant font-label text-label-lg hover:bg-light-surface-mint hover:border-emerald-green focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-green transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Explore Our Services</span>
+                </a>
+              </div>
+
+              <div class="flex flex-wrap items-center gap-gutter-lg pt-gutter-sm text-light-on-surface-alt">
+                <div class="flex items-center gap-gutter-xs">
+                  <i data-lucide="map-pin" class="w-4 h-4 text-emerald-green" aria-hidden="true"></i>
+                  <span class="font-body text-body-sm">Rawalpindi &amp; Islamabad</span>
+                </div>
+                <div class="flex items-center gap-gutter-xs">
+                  <i data-lucide="file-check" class="w-4 h-4 text-emerald-green" aria-hidden="true"></i>
+                  <span class="font-body text-body-sm">Prescription-Guided Support</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Hero Visual + Illustrative Interface Cards -->
+            <div class="lg:col-span-6 relative">
+              <div class="hero-image-wrap relative rounded-xl overflow-hidden border border-outline shadow-xl bg-light-surface">
+                <img onerror="this.onerror=null;this.src='https://lh3.googleusercontent.com/aida/ALJJyrBu5ThQeDAadQ-zZyHY_z6bVU9C_O2kkpDztbty0MniRaKYPQg1t4Ds732LQohtOnaur_P6FuC3S7c6aOwT-EV4NhOe8xGkhm-ePeZyE47He_Bebwj7QQ7hohzCenFylXo-vLlpE7DF2AmlZsL5cjnqgKzFAEGIBrGOp9FJ8Y4kSpabKzPVa_stRGmRlefPsbU8fs1iaj-JjkrUs_gmWgKv213xpuUoHgJIUemMlGMSN_FcHM4S-ZncPIPb0N8VnGlWgNo'" src="images/pharmacist-delivery.jpg" alt="AmirMeds pharmacist preparing and handing over a sealed medicine delivery package" class="w-full aspect-[4/3] object-cover" width="800" height="600">
+              </div>
+
+              <!-- Illustrative Workflow Cards (explicitly labeled as illustrative) -->
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-sm mt-gutter-md">
+                <div class="bg-light-surface/95 backdrop-blur-sm rounded-md border border-outline p-gutter-md shadow-sm flex items-start gap-gutter-sm">
+                  <div class="w-9 h-9 rounded-DEFAULT bg-light-surface-mint text-emerald-green flex items-center justify-center shrink-0">
+                    <i data-lucide="file-text" class="w-4 h-4" aria-hidden="true"></i>
+                  </div>
+                  <div class="min-w-0">
+                    <p class="font-label text-label-sm text-light-primary">Illustrative Step</p>
+                    <p class="font-title text-title-md text-light-on-surface">Prescription Received</p>
+                  </div>
+                </div>
+
+                <div class="bg-light-surface/95 backdrop-blur-sm rounded-md border border-outline p-gutter-md shadow-sm flex items-start gap-gutter-sm">
+                  <div class="w-9 h-9 rounded-DEFAULT bg-light-surface-mint text-emerald-green flex items-center justify-center shrink-0">
+                    <i data-lucide="package-check" class="w-4 h-4" aria-hidden="true"></i>
+                  </div>
+                  <div class="min-w-0">
+                    <p class="font-label text-label-sm text-light-primary">Illustrative Step</p>
+                    <p class="font-title text-title-md text-light-on-surface">Medicine Order</p>
+                  </div>
+                </div>
+
+                <div class="bg-light-surface/95 backdrop-blur-sm rounded-md border border-outline p-gutter-md shadow-sm flex items-start gap-gutter-sm">
+                  <div class="w-9 h-9 rounded-DEFAULT bg-light-surface-mint text-emerald-green flex items-center justify-center shrink-0">
+                    <i data-lucide="truck" class="w-4 h-4" aria-hidden="true"></i>
+                  </div>
+                  <div class="min-w-0">
+                    <p class="font-label text-label-sm text-light-primary">Illustrative Step</p>
+                    <p class="font-title text-title-md text-light-on-surface">Delivery Updates</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- C. ABOUT AMIRMEDS -->
+      <section id="about" class="py-section-sm lg:py-section-lg bg-light-surface-alt">
+        <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+            <div class="lg:col-span-5 reveal-up">
+              <div class="rounded-xl overflow-hidden border border-outline shadow-lg bg-light-surface">
+                <img onerror="this.onerror=null;this.src='https://lh3.googleusercontent.com/aida/ALJJyrDr92dHr2Ns3jOXB1JTLOJazn-b9rw92gd_4vW-pyZ2_Ynp0ha0WCptRIvEE4aaW3f1XdUPSR47P0OsKyd_ALinvBPcKJB-H53T4BzfM1Epv2vYQ8WMmmWu7A02u6LqSDgaRr1EAq4vcJByz0pU6mr8TW8AbTeCHgMM_KhZVeECX0lZCeRgyJsleZKplqZGP4CacKWzHWLl__64sFjKin7muG00eX3VoT-vevIl6n6MjlcKAvvvs1atSpDatyw'" src="images/pharmacy-counter.jpg" alt="Clean modern AmirMeds pharmacy counter with organized prescription medicines" loading="lazy" class="w-full aspect-[4/3] object-cover" width="800" height="600">
+              </div>
+            </div>
+
+            <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+              <div class="reveal-up flex flex-col gap-gutter-md">
+                <span class="font-label text-label-md text-emerald-green uppercase tracking-wider">About AmirMeds</span>
+                <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-deep-navy text-balance">
+                  A Better Way to Manage Your Medicines.
+                </h2>
+                <p class="font-body text-body-lg text-light-on-surface-alt max-w-prose text-pretty">
+                  At AmirMeds, we believe that accessing medicines should be simple and convenient. Our goal is to make pharmacy services easier through prescription sharing, organized medication support and convenient delivery.
+                </p>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md stagger-cards">
+                <!-- COMPONENT: card-elevated -->
+                <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="stagger-card bg-light-surface rounded-md border border-outline p-gutter-lg shadow-sm card-hover-shadow hover:border-emerald-green flex flex-col gap-gutter-sm">
+                  <div class="w-11 h-11 rounded-DEFAULT bg-light-surface-mint text-emerald-green flex items-center justify-center">
+                    <i data-lucide="clock" class="w-5 h-5" aria-hidden="true"></i>
+                  </div>
+                  <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Healthcare Convenience.</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-alt" data-design-text-token="body-sm">
+                    Skip multiple pharmacy visits by sharing your requirements directly with our team.
+                  </p>
+                </article>
+
+                <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="stagger-card bg-light-surface rounded-md border border-outline p-gutter-lg shadow-sm card-hover-shadow hover:border-emerald-green flex flex-col gap-gutter-sm">
+                  <div class="w-11 h-11 rounded-DEFAULT bg-light-surface-mint text-emerald-green flex items-center justify-center">
+                    <i data-lucide="calendar-check" class="w-5 h-5" aria-hidden="true"></i>
+                  </div>
+                  <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Organized Medicine Support.</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-alt" data-design-text-token="body-sm">
+                    Structured weekly and daily pill box preparation strictly following your supplied prescription.
+                  </p>
+                </article>
+
+                <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="stagger-card bg-light-surface rounded-md border border-outline p-gutter-lg shadow-sm card-hover-shadow hover:border-emerald-green flex flex-col gap-gutter-sm">
+                  <div class="w-11 h-11 rounded-DEFAULT bg-light-surface-mint text-emerald-green flex items-center justify-center">
+                    <i data-lucide="heart-handshake" class="w-5 h-5" aria-hidden="true"></i>
+                  </div>
+                  <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Customer-Focused Service.</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-alt" data-design-text-token="body-sm">
+                    Attentive support for individuals and families caring for elderly loved ones.
+                  </p>
+                </article>
+
+                <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="stagger-card bg-light-surface rounded-md border border-outline p-gutter-lg shadow-sm card-hover-shadow hover:border-emerald-green flex flex-col gap-gutter-sm">
+                  <div class="w-11 h-11 rounded-DEFAULT bg-light-surface-mint text-emerald-green flex items-center justify-center">
+                    <i data-lucide="truck" class="w-5 h-5" aria-hidden="true"></i>
+                  </div>
+                  <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Convenient Delivery.</h3>
+                  <p class="font-body text-body-sm text-light-on-surface-alt" data-design-text-token="body-sm">
+                    Reliable doorstep delivery across Rawalpindi and Islamabad service areas.
+                  </p>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- D. OUR SERVICES -->
+      <section id="services" class="py-section-sm lg:py-section-lg bg-light-surface relative">
+        <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl">
+          <div class="reveal-up max-w-2xl mb-gutter-xl flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-md text-emerald-green uppercase tracking-wider">Our Services</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-deep-navy text-balance">
+              Healthcare Services Designed Around You.
+            </h2>
+            <p class="font-body text-body-md text-light-on-surface-alt">
+              Every service is built to make obtaining and organizing your prescribed medicines straightforward and dependable.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-gutter-lg items-stretch stagger-cards">
+            <!-- Service 1 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="stagger-card h-full bg-light-surface rounded-lg border border-outline p-gutter-xl shadow-sm card-hover-shadow hover:border-emerald-green flex flex-col justify-between gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="w-14 h-14 rounded-md bg-light-surface-mint text-emerald-green flex items-center justify-center">
+                  <i data-lucide="store" class="w-7 h-7" aria-hidden="true"></i>
+                </div>
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Online Pharmacy</h3>
+                <p class="font-body text-body-md text-light-on-surface-alt" data-design-text-token="body-md">
+                  Convenient pharmacy services and medicine ordering.
+                </p>
+              </div>
+              <footer>
+                <button type="button" data-service-modal="online-pharmacy" class="service-learn-more inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:text-deep-navy focus-visible:outline focus-visible:outline-2 focus-visible:outline-emerald-green rounded-sm transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Learn More</span>
+                  <i data-lucide="arrow-right" class="w-4 h-4" aria-hidden="true"></i>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Service 2 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="stagger-card h-full bg-light-surface rounded-lg border border-outline p-gutter-xl shadow-sm card-hover-shadow hover:border-emerald-green flex flex-col justify-between gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="w-14 h-14 rounded-md bg-light-surface-mint text-emerald-green flex items-center justify-center">
+                  <i data-lucide="file-plus-2" class="w-7 h-7" aria-hidden="true"></i>
+                </div>
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Prescription Sharing</h3>
+                <p class="font-body text-body-md text-light-on-surface-alt" data-design-text-token="body-md">
+                  Share your prescription for assistance with your medicine requirements.
+                </p>
+              </div>
+              <footer>
+                <button type="button" data-service-modal="prescription-sharing" class="service-learn-more inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:text-deep-navy focus-visible:outline focus-visible:outline-2 focus-visible:outline-emerald-green rounded-sm transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Learn More</span>
+                  <i data-lucide="arrow-right" class="w-4 h-4" aria-hidden="true"></i>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Service 3 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="stagger-card h-full bg-light-surface rounded-lg border border-outline p-gutter-xl shadow-sm card-hover-shadow hover:border-emerald-green flex flex-col justify-between gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="w-14 h-14 rounded-md bg-light-surface-mint text-emerald-green flex items-center justify-center">
+                  <i data-lucide="grid-3x3" class="w-7 h-7" aria-hidden="true"></i>
+                </div>
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Daily Pill Box Organization</h3>
+                <p class="font-body text-body-md text-light-on-surface-alt" data-design-text-token="body-md">
+                  Organized medication support according to the supplied prescription.
+                </p>
+              </div>
+              <footer>
+                <button type="button" data-service-modal="pill-box" class="service-learn-more inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:text-deep-navy focus-visible:outline focus-visible:outline-2 focus-visible:outline-emerald-green rounded-sm transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Learn More</span>
+                  <i data-lucide="arrow-right" class="w-4 h-4" aria-hidden="true"></i>
+                </button>
+              </footer>
+            </article>
+
+            <!-- Service 4 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="stagger-card h-full bg-light-surface rounded-lg border border-outline p-gutter-xl shadow-sm card-hover-shadow hover:border-emerald-green flex flex-col justify-between gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="w-14 h-14 rounded-md bg-light-surface-mint text-emerald-green flex items-center justify-center">
+                  <i data-lucide="package" class="w-7 h-7" aria-hidden="true"></i>
+                </div>
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Medicine Delivery</h3>
+                <p class="font-body text-body-md text-light-on-surface-alt" data-design-text-token="body-md">
+                  Convenient delivery within supported service areas.
+                </p>
+              </div>
+              <footer>
+                <button type="button" data-service-modal="medicine-delivery" class="service-learn-more inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:text-deep-navy focus-visible:outline focus-visible:outline-2 focus-visible:outline-emerald-green rounded-sm transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Learn More</span>
+                  <i data-lucide="arrow-right" class="w-4 h-4" aria-hidden="true"></i>
+                </button>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- E. DAILY MEDICATION ORGANIZATION -->
+      <section id="medication-organization" class="py-section-sm lg:py-section-lg bg-light-surface-mint/60 mint-glow">
+        <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+            <div class="lg:col-span-6 flex flex-col gap-gutter-lg reveal-up">
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="font-label text-label-md text-emerald-green uppercase tracking-wider">A LITTLE EXTRA CARE</span>
+                <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-deep-navy text-balance">
+                  Never Feel Overwhelmed Managing Your Medicines.
+                </h2>
+                <p class="font-body text-body-lg text-light-on-surface-alt text-pretty">
+                  Managing multiple daily doses can feel stressful—especially when caring for elderly parents or loved ones. AmirMeds helps organize your weekly medication schedule into a clear, 21-compartment daily pill box so every morning, noon, and night dose is ready to take.
+                </p>
+              </div>
+
+              <!-- Three Steps -->
+              <div class="flex flex-col gap-gutter-md">
+                <div class="bg-light-surface rounded-md border border-outline p-gutter-md flex items-start gap-gutter-md">
+                  <span class="w-10 h-10 rounded-full bg-light-primary text-light-on-primary font-label text-label-md flex items-center justify-center shrink-0 tabular-nums">01</span>
+                  <div>
+                    <h3 class="font-title text-title-md text-light-on-surface">01 — Share Your Prescription.</h3>
+                    <p class="font-body text-body-sm text-light-on-surface-alt">Send your valid prescription and let us know if you would like daily pill box organization.</p>
+                  </div>
+                </div>
+
+                <div class="bg-light-surface rounded-md border border-outline p-gutter-md flex items-start gap-gutter-md">
+                  <span class="w-10 h-10 rounded-full bg-light-primary text-light-on-primary font-label text-label-md flex items-center justify-center shrink-0 tabular-nums">02</span>
+                  <div>
+                    <h3 class="font-title text-title-md text-light-on-surface">02 — Organized With Care.</h3>
+                    <p class="font-body text-body-sm text-light-on-surface-alt">Your medicines are arranged into labeled daily compartments strictly according to your supplied prescription.</p>
+                  </div>
+                </div>
+
+                <div class="bg-light-surface rounded-md border border-outline p-gutter-md flex items-start gap-gutter-md">
+                  <span class="w-10 h-10 rounded-full bg-light-primary text-light-on-primary font-label text-label-md flex items-center justify-center shrink-0 tabular-nums">03</span>
+                  <div>
+                    <h3 class="font-title text-title-md text-light-on-surface">03 — Convenient Delivery.</h3>
+                    <p class="font-body text-body-sm text-light-on-surface-alt">Receive your organized weekly pill box at your doorstep in Rawalpindi or Islamabad.</p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Important clinical disclaimer -->
+              <div class="rounded-DEFAULT bg-light-surface border border-gold/40 p-gutter-md flex items-start gap-gutter-sm">
+                <i data-lucide="info" class="w-5 h-5 text-deep-navy shrink-0 mt-0.5" aria-hidden="true"></i>
+                <p class="font-body text-body-sm text-light-on-surface-alt">
+                  AmirMeds does not independently determine dosages or alter prescriptions. All medication organization strictly follows the supplied prescription and guidance from your healthcare professional.
+                </p>
+              </div>
+
+              <div>
+                <a href="#contact" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-deep-navy focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-green transition-colors duration-state-change shadow-md">
+                  <span>Get Started Today</span>
+                  <i data-lucide="arrow-right" class="w-4 h-4" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+
+            <!-- 21-Compartment Visual & Elderly Care Imagery -->
+            <div class="lg:col-span-6 flex flex-col gap-gutter-lg reveal-up">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <div class="rounded-lg overflow-hidden border border-outline shadow-md bg-light-surface">
+                  <img onerror="this.onerror=null;this.src='https://lh3.googleusercontent.com/aida/ALJJyrAySDwtWWMP6ujbX61k_QO8e6-DBLi5fgVuC5SqoVN0v_RDpWZAksBYBXe66TBGQPZWWbgJTHcSd12bSJGT4SQlWdhdikmBOeYtYV-50GY06_AXnwta1kJEe5m8YEQY7rYnGDKDmm6riUfW4sok-ssDjv_T2ksOzlL7teYdOUBbYwPYzkeUbzoBFJ0CfRmmsUxnK-Jjy9HZwZNYos612CGSU2-hc5sUKb6D7keTWYnw8TQsgcxhByCdqb-wIg'" src="images/pill-organizer.jpg" alt="21-compartment weekly pill organizer box arranged for morning, noon, and night" loading="lazy" class="w-full aspect-[4/3] object-cover" width="600" height="450">
+                </div>
+                <div class="rounded-lg overflow-hidden border border-outline shadow-md bg-light-surface">
+                  <img onerror="this.onerror=null;this.src='https://lh3.googleusercontent.com/aida/ALJJyrBz9Q6ETjcSo7IfFG84L6DvPNK54ELWnXDNAadjWfV6Knfn_4pq-ZVue4PDoquvHanYebofv-hUqIJmQhpb0uZUEXObgLncFYVDZCepmjXaISWmBPNt-2lNqsYAYyVrfubOHyLQqelJzoA-Erc9MXyggSh0ubMZl49QORHWPwjH3aDHbChYzAfNK22nUSD4uGr783N4SXm3UM_C2WEKL7PlIlu9rBEbOWwopSOaebSV6gY_vF0ma9A2fobK4VsizA'" src="images/family-support.jpg" alt="Elderly family member smiling while organizing weekly medicines with support" loading="lazy" class="w-full aspect-[4/3] object-cover" width="600" height="450">
+                </div>
+              </div>
+
+              <!-- Clear 21-Compartment Weekly Organizer Grid -->
+              <div class="bg-light-surface rounded-lg border border-outline p-gutter-lg shadow-sm">
+                <div class="flex flex-wrap items-center justify-between gap-gutter-sm mb-gutter-md">
+                  <h3 class="font-title text-title-md text-deep-navy">21-Compartment Weekly Schedule</h3>
+                  <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-mint font-label text-label-sm text-light-primary">7 Days × 3 Times</span>
+                </div>
+                <div class="overflow-x-auto">
+                  <table class="w-full text-left border-collapse">
+                    <thead>
+                      <tr class="border-b border-outline">
+                        <th class="py-gutter-xs pr-gutter-sm font-label text-label-sm text-light-on-surface-alt">Time</th>
+                        <th class="py-gutter-xs px-1 font-label text-label-sm text-deep-navy text-center">Mon</th>
+                        <th class="py-gutter-xs px-1 font-label text-label-sm text-deep-navy text-center">Tue</th>
+                        <th class="py-gutter-xs px-1 font-label text-label-sm text-deep-navy text-center">Wed</th>
+                        <th class="py-gutter-xs px-1 font-label text-label-sm text-deep-navy text-center">Thu</th>
+                        <th class="py-gutter-xs px-1 font-label text-label-sm text-deep-navy text-center">Fri</th>
+                        <th class="py-gutter-xs px-1 font-label text-label-sm text-deep-navy text-center">Sat</th>
+                        <th class="py-gutter-xs px-1 font-label text-label-sm text-deep-navy text-center">Sun</th>
+                      </tr>
+                    </thead>
+                    <tbody class="font-body text-body-sm">
+                      <tr class="border-b border-outline/60">
+                        <td class="py-gutter-sm pr-gutter-sm font-label text-label-sm text-light-primary">Morning</td>
+                        <td class="p-1 text-center"><span class="inline-block w-6 h-6 rounded-sm bg-light-surface-mint border border-emerald-green/30"></span></td>
+                        <td class="p-1 text-center"><span class="inline-block w-6 h-6 rounded-sm bg-light-surface-mint border border-emerald-green/30"></span></td>
+                        <td class="p-1 text-center"><span class="inline-block w-6 h-6 rounded-sm bg-light-surface-mint border border-emerald-green/30"></span></td>
+                        <td class="p-1 text-center"><span class="inline-block w-6 h-6 rounded-sm bg-light-surface-mint border border-emerald-green/30"></span></td>
+                        <td class="p-1 text-center"><span class="inline-block w-6 h-6 rounded-sm bg-light-surface-mint border border-emerald-green/30"></span></td>
+                        <td class="p-1 text-center"><span class="inline-block w-6 h-6 rounded-sm bg-light-surface-mint border border-emerald-green/30"></span></td>
+                        <td class="p-1 text-center"><span class="inline-block w-6 h-6 rounded-sm bg-light-surface-mint border border-emerald-green/30"></span></td>
+                      </tr>
+                      <tr class="border-b border-outline/60">
+                        <td class="py-gutter-sm pr-gutter-sm font-label text-label-sm text-deep-navy">Noon</td>
+                        <td class="p-1 text-center"><span class="inline-block w-6 h-6 rounded-sm bg-light-surface-alt border border-gold/50"></span></td>
+                        <td class="p-1 text-center"><span class="inline-block w-6 h-6 rounded-sm bg-light-surface-alt border border-gold/50"></span></td>
+                        <td class="p-1 text-center"><span class="inline-block w-6 h-6 rounded-sm bg-light-surface-alt border border-gold/50"></span></td>
+                        <td class="p-1 text-center"><span class="inline-block w-6 h-6 rounded-sm bg-light-surface-alt border border-gold/50"></span></td>
+                        <td class="p-1 text-center"><span class="inline-block w-6 h-6 rounded-sm bg-light-surface-alt border border-gold/50"></span></td>
+                        <td class="p-1 text-center"><span class="inline-block w-6 h-6 rounded-sm bg-light-surface-alt border border-gold/50"></span></td>
+                        <td class="p-1 text-center"><span class="inline-block w-6 h-6 rounded-sm bg-light-surface-alt border border-gold/50"></span></td>
+                      </tr>
+                      <tr>
+                        <td class="py-gutter-sm pr-gutter-sm font-label text-label-sm text-royal-navy">Night</td>
+                        <td class="p-1 text-center"><span class="inline-block w-6 h-6 rounded-sm bg-deep-navy/10 border border-deep-navy/25"></span></td>
+                        <td class="p-1 text-center"><span class="inline-block w-6 h-6 rounded-sm bg-deep-navy/10 border border-deep-navy/25"></span></td>
+                        <td class="p-1 text-center"><span class="inline-block w-6 h-6 rounded-sm bg-deep-navy/10 border border-deep-navy/25"></span></td>
+                        <td class="p-1 text-center"><span class="inline-block w-6 h-6 rounded-sm bg-deep-navy/10 border border-deep-navy/25"></span></td>
+                        <td class="p-1 text-center"><span class="inline-block w-6 h-6 rounded-sm bg-deep-navy/10 border border-deep-navy/25"></span></td>
+                        <td class="p-1 text-center"><span class="inline-block w-6 h-6 rounded-sm bg-deep-navy/10 border border-deep-navy/25"></span></td>
+                        <td class="p-1 text-center"><span class="inline-block w-6 h-6 rounded-sm bg-deep-navy/10 border border-deep-navy/25"></span></td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- F. HOW IT WORKS -->
+      <section id="how-it-works" class="py-section-sm lg:py-section-lg bg-light-surface">
+        <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl">
+          <div class="reveal-up text-center max-w-2xl mx-auto mb-gutter-xl flex flex-col items-center gap-gutter-sm">
+            <span class="font-label text-label-md text-emerald-green uppercase tracking-wider">How It Works</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-deep-navy text-balance">
+              Getting Your Medicines Is Simple.
+            </h2>
+          </div>
+
+          <div class="relative grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-lg stagger-cards">
+            <!-- Emerald connecting line on desktop -->
+            <div class="hidden lg:block absolute top-8 left-16 right-16 h-0.5 bg-emerald-green/25 pointer-events-none" aria-hidden="true"></div>
+
+            <!-- Step 1 -->
+            <div class="stagger-card relative bg-light-surface-alt rounded-lg border border-outline p-gutter-lg flex flex-col items-center text-center gap-gutter-md">
+              <div class="w-16 h-16 rounded-full bg-light-primary text-light-on-primary font-headline text-title-lg flex items-center justify-center shadow-sm relative z-10 tabular-nums">
+                01
+              </div>
+              <div class="w-10 h-10 rounded-DEFAULT bg-light-surface-mint text-emerald-green flex items-center justify-center">
+                <i data-lucide="upload" class="w-5 h-5" aria-hidden="true"></i>
+              </div>
+              <h3 class="font-title text-title-lg text-deep-navy">01. Share Your Prescription.</h3>
+              <p class="font-body text-body-sm text-light-on-surface-alt">
+                Send your prescription details and medicine request through our contact form.
+              </p>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="stagger-card relative bg-light-surface-alt rounded-lg border border-outline p-gutter-lg flex flex-col items-center text-center gap-gutter-md">
+              <div class="w-16 h-16 rounded-full bg-light-primary text-light-on-primary font-headline text-title-lg flex items-center justify-center shadow-sm relative z-10 tabular-nums">
+                02
+              </div>
+              <div class="w-10 h-10 rounded-DEFAULT bg-light-surface-mint text-emerald-green flex items-center justify-center">
+                <i data-lucide="clipboard-check" class="w-5 h-5" aria-hidden="true"></i>
+              </div>
+              <h3 class="font-title text-title-lg text-deep-navy">02. Confirm Your Requirements.</h3>
+              <p class="font-body text-body-sm text-light-on-surface-alt">
+                Our team reviews your request and confirms availability and delivery details with you.
+              </p>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="stagger-card relative bg-light-surface-alt rounded-lg border border-outline p-gutter-lg flex flex-col items-center text-center gap-gutter-md">
+              <div class="w-16 h-16 rounded-full bg-light-primary text-light-on-primary font-label text-title-lg flex items-center justify-center shadow-sm relative z-10 tabular-nums">
+                03
+              </div>
+              <div class="w-10 h-10 rounded-DEFAULT bg-light-surface-mint text-emerald-green flex items-center justify-center">
+                <i data-lucide="package-check" class="w-5 h-5" aria-hidden="true"></i>
+              </div>
+              <h3 class="font-title text-title-lg text-deep-navy">03. Medicine Preparation.</h3>
+              <p class="font-body text-body-sm text-light-on-surface-alt">
+                Your medicines—and optional daily pill box organization—are carefully prepared.
+              </p>
+            </div>
+
+            <!-- Step 4 -->
+            <div class="stagger-card relative bg-light-surface-alt rounded-lg border border-outline p-gutter-lg flex flex-col items-center text-center gap-gutter-md">
+              <div class="w-16 h-16 rounded-full bg-light-primary text-light-on-primary font-headline text-title-lg flex items-center justify-center shadow-sm relative z-10 tabular-nums">
+                04
+              </div>
+              <div class="w-10 h-10 rounded-DEFAULT bg-light-surface-mint text-emerald-green flex items-center justify-center">
+                <i data-lucide="home" class="w-5 h-5" aria-hidden="true"></i>
+              </div>
+              <h3 class="font-title text-title-lg text-deep-navy">04. Delivery.</h3>
+              <p class="font-body text-body-sm text-light-on-surface-alt">
+                Delivered conveniently to your home within supported areas of Rawalpindi and Islamabad.
+              </p>
+            </div>
+          </div>
+
+          <div class="mt-gutter-xl text-center">
+            <a href="#contact" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-deep-navy focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-green transition-colors duration-state-change shadow-md">
+              <span>Start Your Order</span>
+              <i data-lucide="arrow-right" class="w-4 h-4" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- G. WHY CHOOSE AMIRMEDS? -->
+      <section id="why-amirmeds" class="py-section-sm lg:py-section-lg bg-light-surface-alt">
+        <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl">
+          <div class="reveal-up max-w-2xl mb-gutter-xl flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-md text-emerald-green uppercase tracking-wider">Why Choose AmirMeds?</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-deep-navy text-balance">
+              Care That Makes a Difference.
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-lg stagger-cards">
+            <article class="stagger-card bg-light-surface rounded-md border border-outline p-gutter-lg shadow-sm card-hover-shadow hover:border-emerald-green flex flex-col gap-gutter-md">
+              <div class="w-12 h-12 rounded-DEFAULT bg-light-surface-mint text-emerald-green flex items-center justify-center">
+                <i data-lucide="share-2" class="w-6 h-6" aria-hidden="true"></i>
+              </div>
+              <h3 class="font-title text-title-lg text-deep-navy">Convenient Prescription Sharing.</h3>
+              <p class="font-body text-body-sm text-light-on-surface-alt">
+                Submit your prescription in moments so our team can assist with your medicine requirements.
+              </p>
+            </article>
+
+            <article class="stagger-card bg-light-surface rounded-md border border-outline p-gutter-lg shadow-sm card-hover-shadow hover:border-emerald-green flex flex-col gap-gutter-md">
+              <div class="w-12 h-12 rounded-DEFAULT bg-light-surface-mint text-emerald-green flex items-center justify-center">
+                <i data-lucide="layers" class="w-6 h-6" aria-hidden="true"></i>
+              </div>
+              <h3 class="font-title text-title-lg text-deep-navy">Organized Medication Support.</h3>
+              <p class="font-body text-body-sm text-light-on-surface-alt text-pretty">
+                Daily pill box organization designed to help keep routines simple and clear.
+              </p>
+            </article>
+
+            <article class="stagger-card bg-light-surface rounded-md border border-outline p-gutter-lg shadow-sm card-hover-shadow hover:border-emerald-green flex flex-col gap-gutter-md">
+              <div class="w-12 h-12 rounded-DEFAULT bg-light-surface-mint text-emerald-green flex items-center justify-center">
+                <i data-lucide="check-circle-2" class="w-6 h-6" aria-hidden="true"></i>
+              </div>
+              <h3 class="font-title text-title-lg text-deep-navy">Simplified Medicine Ordering.</h3>
+              <p class="font-body text-body-sm text-light-on-surface-alt">
+                A clear, guided process from initial request through confirmation and delivery.
+              </p>
+            </article>
+
+            <article class="stagger-card bg-light-surface rounded-md border border-outline p-gutter-lg shadow-sm card-hover-shadow hover:border-emerald-green flex flex-col gap-gutter-md">
+              <div class="w-12 h-12 rounded-DEFAULT bg-light-surface-mint text-emerald-green flex items-center justify-center">
+                <i data-lucide="shield-check" class="w-6 h-6" aria-hidden="true"></i>
+              </div>
+              <h3 class="font-title text-title-lg text-deep-navy">Trusted Pharmacy Partnership.</h3>
+              <p class="font-body text-body-sm text-light-on-surface-alt">
+                Dedicated service focused on accuracy, respect, and your family&#39;s peace of mind.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- H. SERVICE AREAS -->
+      <section id="service-areas" class="py-section-sm lg:py-section-lg bg-light-surface">
+        <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center bg-light-surface-mint/70 rounded-xl border border-outline p-gutter-lg sm:p-gutter-xl">
+            <div class="lg:col-span-6 flex flex-col gap-gutter-lg reveal-up">
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="font-label text-label-md text-emerald-green uppercase tracking-wider">Service Areas</span>
+                <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-deep-navy text-balance">
+                  Bringing Pharmacy Convenience Closer to You.
+                </h2>
+                <p class="font-body text-body-lg text-light-on-surface-alt text-pretty">
+                  Serving customers with medication support and delivery in Rawalpindi and Islamabad.
+                </p>
+              </div>
+
+              <!-- Interactive Delivery Availability Checker -->
+              <div class="bg-light-surface rounded-md border border-outline p-gutter-lg flex flex-col gap-gutter-md">
+                <label for="area-check-input" class="font-label text-label-md text-deep-navy">
+                  Check Delivery Availability
+                </label>
+                <div class="flex flex-col sm:flex-row gap-gutter-sm">
+                  <input id="area-check-input" type="text" placeholder="Enter your city or sector (e.g., F-7 Islamabad, Bahria Town)" class="flex-1 rounded-DEFAULT border border-outline-variant bg-light-surface px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-body-text/60 focus:border-emerald-green focus:ring-2 focus:ring-emerald-green/20 focus:outline-none">
+                  <button id="area-check-btn" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-deep-navy focus-visible:outline focus-visible:outline-2 focus-visible:outline-emerald-green transition-colors duration-state-change shrink-0">
+                    <span>Check Availability</span>
+                  </button>
+                </div>
+                <div id="area-check-result" aria-live="polite" hidden class="rounded-DEFAULT p-gutter-sm font-body text-body-sm"></div>
+              </div>
+            </div>
+
+            <!-- Map-inspired Twin Cities Visual -->
+            <div class="lg:col-span-6 reveal-up">
+              <div class="bg-light-surface rounded-lg border border-outline p-gutter-lg shadow-sm relative overflow-hidden">
+                <svg viewBox="0 0 520 320" class="w-full h-auto" role="img" aria-label="Map illustration showing AmirMeds service coverage in Islamabad and Rawalpindi">
+                  <rect width="520" height="320" rx="16" fill="#F8FAF9"></rect>
+                  <!-- Subtle grid lines -->
+                  <path d="M0 80 H520 M0 160 H520 M0 240 H520 M130 0 V320 M260 0 V320 M390 0 V320" stroke="#D9E6D7" stroke-width="1" stroke-dasharray="4 4"></path>
+                  <!-- Connecting Highway Line -->
+                  <path d="M165 110 C215 150, 290 175, 355 215" stroke="#078B45" stroke-width="3" stroke-dasharray="6 6" fill="none"></path>
+                  <!-- Islamabad Zone -->
+                  <circle cx="165" cy="110" r="64" fill="#E8F5ED" stroke="#078B45" stroke-width="2"></circle>
+                  <circle cx="165" cy="110" r="10" fill="#046A38"></circle>
+                  <text x="165" y="88" text-anchor="middle" fill="#073763" font-family="Manrope, sans-serif" font-size="16" font-weight="700">Islamabad</text>
+                  <text x="165" y="136" text-anchor="middle" fill="#354052" font-family="Inter, sans-serif" font-size="12">Supported Delivery Zone</text>
+                  <!-- Rawalpindi Zone -->
+                  <circle cx="355" cy="215" r="64" fill="#E8F5ED" stroke="#078B45" stroke-width="2"></circle>
+                  <circle cx="355" cy="215" r="10" fill="#046A38"></circle>
+                  <text x="355" y="193" text-anchor="middle" fill="#073763" font-family="Manrope, sans-serif" font-size="16" font-weight="700">Rawalpindi</text>
+                  <text x="355" y="241" text-anchor="middle" fill="#354052" font-family="Inter, sans-serif" font-size="12">Supported Delivery Zone</text>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- I. FAQ -->
+      <section id="faq" class="py-section-sm lg:py-section-lg bg-light-surface-alt">
+        <div class="max-w-4xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl">
+          <div class="reveal-up text-center mb-gutter-xl flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-md text-emerald-green uppercase tracking-wider">Frequently Asked Questions</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-deep-navy text-balance">
+              Clear Answers for Your Peace of Mind.
+            </h2>
+          </div>
+
+          <!-- COMPONENT: accordion-group -->
+          <div data-component-id="accordion-group" data-component-type="accordion" data-component-variant="group" class="flex flex-col gap-gutter-md">
+            <details name="faq-group" open class="group bg-light-surface rounded-md border border-outline open:border-emerald-green transition-colors duration-state-change">
+              <summary class="flex items-center justify-between gap-gutter-md p-gutter-lg cursor-pointer list-none select-none focus-visible:outline focus-visible:outline-2 focus-visible:outline-emerald-green rounded-md">
+                <span class="font-title text-title-md text-deep-navy" data-design-text-token="title-md">1. How can I order medicines?</span>
+                <span class="w-8 h-8 rounded-full bg-light-surface-mint text-light-primary flex items-center justify-center shrink-0 transition-transform duration-state-change group-open:rotate-180" aria-hidden="true">
+                  <i data-lucide="chevron-down" class="w-4 h-4"></i>
+                </span>
+              </summary>
+              <div class="px-gutter-lg pb-gutter-lg pt-gutter-xs">
+                <p class="font-body text-body-md text-light-on-surface-alt" data-design-text-token="body-md">
+                  Use our Contact and Order section below to submit your name, phone number, message, and prescription attachment. Our team will review your requirements and confirm your order.
+                </p>
+              </div>
+            </details>
+
+            <details name="faq-group" class="group bg-light-surface rounded-md border border-outline open:border-emerald-green transition-colors duration-state-change">
+              <summary class="flex items-center justify-between gap-gutter-md p-gutter-lg cursor-pointer list-none select-none focus-visible:outline focus-visible:outline-2 focus-visible:outline-emerald-green rounded-md">
+                <span class="font-title text-title-md text-deep-navy" data-design-text-token="title-md">2. How do I share my prescription?</span>
+                <span class="w-8 h-8 rounded-full bg-light-surface-mint text-light-primary flex items-center justify-center shrink-0 transition-transform duration-state-change group-open:rotate-180" aria-hidden="true">
+                  <i data-lucide="chevron-down" class="w-4 h-4"></i>
+                </span>
+              </summary>
+              <div class="px-gutter-lg pb-gutter-lg pt-gutter-xs">
+                <p class="font-body text-body-md text-light-on-surface-alt" data-design-text-token="body-md">
+                  You can attach a clear photo (JPG, PNG) or PDF of your valid prescription directly in the Contact and Order form. Keep your prescription readable so our team can assist accurately.
+                </p>
+              </div>
+            </details>
+
+            <details name="faq-group" class="group bg-light-surface rounded-md border border-outline open:border-emerald-green transition-colors duration-state-change">
+              <summary class="flex items-center justify-between gap-gutter-md p-gutter-lg cursor-pointer list-none select-none focus-visible:outline focus-visible:outline-2 focus-visible:outline-emerald-green rounded-md">
+                <span class="font-title text-title-md text-deep-navy" data-design-text-token="title-md">3. What is the daily pill box service?</span>
+                <span class="w-8 h-8 rounded-full bg-light-surface-mint text-light-primary flex items-center justify-center shrink-0 transition-transform duration-state-change group-open:rotate-180" aria-hidden="true">
+                  <i data-lucide="chevron-down" class="w-4 h-4"></i>
+                </span>
+              </summary>
+              <div class="px-gutter-lg pb-gutter-lg pt-gutter-xs">
+                <p class="font-body text-body-md text-light-on-surface-alt" data-design-text-token="body-md">
+                  Our daily pill box service organizes your medicines into a 21-compartment weekly organizer (Morning, Noon, and Night for 7 days) strictly following your supplied prescription and your healthcare professional&#39;s instructions.
+                </p>
+              </div>
+            </details>
+
+            <details name="faq-group" class="group bg-light-surface rounded-md border border-outline open:border-emerald-green transition-colors duration-state-change">
+              <summary class="flex items-center justify-between gap-gutter-md p-gutter-lg cursor-pointer list-none select-none focus-visible:outline focus-visible:outline-2 focus-visible:outline-emerald-green rounded-md">
+                <span class="font-title text-title-md text-deep-navy" data-design-text-token="title-md">4. Can I arrange medicines for elderly family members?</span>
+                <span class="w-8 h-8 rounded-full bg-light-surface-mint text-light-primary flex items-center justify-center shrink-0 transition-transform duration-state-change group-open:rotate-180" aria-hidden="true">
+                  <i data-lucide="chevron-down" class="w-4 h-4"></i>
+                </span>
+              </summary>
+              <div class="px-gutter-lg pb-gutter-lg pt-gutter-xs">
+                <p class="font-body text-body-md text-light-on-surface-alt" data-design-text-token="body-md">
+                  Yes. Many families use AmirMeds to share prescriptions and arrange organized daily pill boxes and doorstep delivery for their elderly parents or relatives in Rawalpindi and Islamabad.
+                </p>
+              </div>
+            </details>
+
+            <details name="faq-group" class="group bg-light-surface rounded-md border border-outline open:border-emerald-green transition-colors duration-state-change">
+              <summary class="flex items-center justify-between gap-gutter-md p-gutter-lg cursor-pointer list-none select-none focus-visible:outline focus-visible:outline-2 focus-visible:outline-emerald-green rounded-md">
+                <span class="font-title text-title-md text-deep-navy" data-design-text-token="title-md">5. Which areas do you serve?</span>
+                <span class="w-8 h-8 rounded-full bg-light-surface-mint text-light-primary flex items-center justify-center shrink-0 transition-transform duration-state-change group-open:rotate-180" aria-hidden="true">
+                  <i data-lucide="chevron-down" class="w-4 h-4"></i>
+                </span>
+              </summary>
+              <div class="px-gutter-lg pb-gutter-lg pt-gutter-xs">
+                <p class="font-body text-body-md text-light-on-surface-alt" data-design-text-token="body-md">
+                  AmirMeds currently serves customers with medication support and delivery in Rawalpindi and Islamabad.
+                </p>
+              </div>
+            </details>
+
+            <details name="faq-group" class="group bg-light-surface rounded-md border border-outline open:border-emerald-green transition-colors duration-state-change">
+              <summary class="flex items-center justify-between gap-gutter-md p-gutter-lg cursor-pointer list-none select-none focus-visible:outline focus-visible:outline-2 focus-visible:outline-emerald-green rounded-md">
+                <span class="font-title text-title-md text-deep-navy" data-design-text-token="title-md">6. How can I contact AmirMeds?</span>
+                <span class="w-8 h-8 rounded-full bg-light-surface-mint text-light-primary flex items-center justify-center shrink-0 transition-transform duration-state-change group-open:rotate-180" aria-hidden="true">
+                  <i data-lucide="chevron-down" class="w-4 h-4"></i>
+                </span>
+              </summary>
+              <div class="px-gutter-lg pb-gutter-lg pt-gutter-xs">
+                <p class="font-body text-body-md text-light-on-surface-alt" data-design-text-token="body-md">
+                  You can reach us anytime using the Contact and Order form below, or connect with us on our official Instagram page (@amirmeds20).
+                </p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- J. CONTACT AND ORDER SECTION -->
+      <section id="contact" class="py-section-sm lg:py-section-lg bg-light-surface">
+        <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+            <div class="lg:col-span-5 flex flex-col gap-gutter-lg reveal-up">
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="font-label text-label-md text-emerald-green uppercase tracking-wider">Contact &amp; Order</span>
+                <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-deep-navy text-balance">
+                  Your Health Matters. Let&#39;s Make Things Easier.
+                </h2>
+                <p class="font-body text-body-lg text-light-on-surface-alt text-pretty">
+                  Have a prescription or need assistance with your medicines? Get in touch with our team.
+                </p>
+              </div>
+
+              <div class="bg-light-surface-alt rounded-md border border-outline p-gutter-lg flex flex-col gap-gutter-md">
+                <div class="flex items-start gap-gutter-sm">
+                  <i data-lucide="instagram" class="w-5 h-5 text-emerald-green shrink-0 mt-0.5" aria-hidden="true"></i>
+                  <div>
+                    <p class="font-title text-title-md text-deep-navy">DM All This Info on Instagram</p>
+                    <p class="font-body text-body-sm text-light-on-surface-alt mb-gutter-xs">
+                      Fill out your details on the right and click Submit Your Request to copy everything in one tap, then send it via DM to our official Instagram:
+                    </p>
+                    <a href="https://www.instagram.com/amirmeds20/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-md text-light-primary hover:underline">
+                      <span>@amirmeds20</span>
+                      <i data-lucide="external-link" class="w-3.5 h-3.5" aria-hidden="true"></i>
+                    </a>
+                  </div>
+                </div>
+                <div class="flex items-start gap-gutter-sm">
+                  <i data-lucide="map-pin" class="w-5 h-5 text-emerald-green shrink-0 mt-0.5" aria-hidden="true"></i>
+                  <div>
+                    <p class="font-title text-title-md text-deep-navy">Service Coverage</p>
+                    <p class="font-body text-body-sm text-light-on-surface-alt">Rawalpindi &amp; Islamabad</p>
+                  </div>
+                </div>
+                <div class="flex items-start gap-gutter-sm">
+                  <i data-lucide="lock" class="w-5 h-5 text-emerald-green shrink-0 mt-0.5" aria-hidden="true"></i>
+                  <div>
+                    <p class="font-title text-title-md text-deep-navy">Prescription Privacy</p>
+                    <p class="font-body text-body-sm text-light-on-surface-alt">Include your prescription image or PDF when messaging us on Instagram so our team can assist accurately.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Order & Contact Form -->
+            <div class="lg:col-span-7 reveal-up">
+              <form id="order-contact-form" novalidate class="bg-light-surface-alt rounded-xl border border-outline p-gutter-lg sm:p-gutter-xl shadow-sm flex flex-col gap-gutter-md">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                  <label class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-md text-deep-navy">Full Name <span class="text-error" aria-hidden="true">*</span></span>
+                    <input id="field-name" name="fullName" type="text" required autocomplete="name" placeholder="Enter your full name" class="w-full rounded-DEFAULT border border-outline-variant bg-light-surface px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-body-text/60 focus:border-emerald-green focus:ring-2 focus:ring-emerald-green/20 focus:outline-none">
+                    <span id="error-name" role="alert" hidden class="font-body text-body-sm text-error">Please enter your full name.</span>
+                  </label>
+
+                  <label class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-md text-deep-navy">Phone Number <span class="text-error" aria-hidden="true">*</span></span>
+                    <input id="field-phone" name="phone" type="tel" required inputmode="tel" autocomplete="tel" placeholder="03XX-XXXXXXX" class="w-full rounded-DEFAULT border border-outline-variant bg-light-surface px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-body-text/60 focus:border-emerald-green focus:ring-2 focus:ring-emerald-green/20 focus:outline-none">
+                    <span id="error-phone" role="alert" hidden class="font-body text-body-sm text-error">Please enter a valid phone number (at least 10 digits).</span>
+                  </label>
+                </div>
+
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-md text-deep-navy">Email Address (Optional)</span>
+                  <input id="field-email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="you@example.com" class="w-full rounded-DEFAULT border border-outline-variant bg-light-surface px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-body-text/60 focus:border-emerald-green focus:ring-2 focus:ring-emerald-green/20 focus:outline-none">
+                  <span id="error-email" role="alert" hidden class="font-body text-body-sm text-error">Please enter a valid email address.</span>
+                </label>
+
+                <label class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-md text-deep-navy">Message <span class="text-error" aria-hidden="true">*</span></span>
+                  <textarea id="field-message" name="message" rows="4" required placeholder="Tell us about your medicine requirements, delivery area in Rawalpindi/Islamabad, or if you need daily pill box organization..." class="w-full rounded-DEFAULT border border-outline-variant bg-light-surface px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-body-text/60 focus:border-emerald-green focus:ring-2 focus:ring-emerald-green/20 focus:outline-none"></textarea>
+                  <span id="error-message" role="alert" hidden class="font-body text-body-sm text-error">Please enter your message or medicine requirements.</span>
+                </label>
+
+                <!-- Prescription Attachment -->
+                <div class="flex flex-col gap-gutter-xs">
+                  <label for="field-prescription" class="font-label text-label-md text-deep-navy">
+                    Prescription Attachment (Optional — JPG, PNG, PDF up to 5MB)
+                  </label>
+                  <div class="rounded-DEFAULT border border-dashed border-outline-variant bg-light-surface p-gutter-md flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-sm">
+                    <input id="field-prescription" name="prescription" type="file" accept=".jpg,.jpeg,.png,.pdf,image/jpeg,image/png,application/pdf" class="block w-full font-body text-body-sm text-light-on-surface-alt file:mr-gutter-md file:py-gutter-xs file:px-gutter-md file:rounded-full file:border-0 file:bg-light-surface-mint file:text-light-primary file:font-label file:text-label-sm hover:file:bg-light-primary hover:file:text-light-on-primary cursor-pointer">
+                    <button id="clear-file-btn" type="button" hidden class="font-label text-label-sm text-error hover:underline shrink-0">
+                      Remove file
+                    </button>
+                  </div>
+                  <span id="file-status" class="font-body text-body-sm text-light-on-surface-alt">No file selected.</span>
+                  <span id="error-file" role="alert" hidden class="font-body text-body-sm text-error">Only JPG, PNG, or PDF files up to 5MB are supported.</span>
+                </div>
+
+                <div class="pt-gutter-xs flex flex-wrap items-center justify-between gap-gutter-md">
+                  <button id="form-submit-btn" type="submit" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-deep-navy focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-green transition-colors duration-state-change shadow-md">
+                    <span>Submit Your Request</span>
+                    <i data-lucide="arrow-right" class="w-4 h-4" aria-hidden="true"></i>
+                  </button>
+                </div>
+
+                <div id="form-feedback" aria-live="polite" hidden class="rounded-md p-gutter-md font-body text-body-sm"></div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- K. FOOTER -->
+    <footer class="bg-deep-navy text-light-on-secondary pt-section-sm pb-gutter-xl">
+      <div class="max-w-7xl mx-auto px-gutter-md sm:px-gutter-lg lg:px-gutter-xl">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-gutter-xl pb-gutter-xl border-b border-light-on-secondary/15">
+          <!-- Brand Column -->
+          <div class="lg:col-span-4 flex flex-col gap-gutter-md">
+            <div class="flex items-center gap-gutter-sm">
+              <img src="images/logo.png" alt="AmirMeds Logo" class="h-12 w-12 object-contain rounded-full bg-light-surface p-0.5">
+              <div>
+                <p class="font-headline text-title-lg text-light-on-secondary">AmirMeds</p>
+                <p class="font-label text-label-sm text-gold">Your Health, Our Priority</p>
+              </div>
+            </div>
+            <p class="font-body text-body-sm text-light-on-secondary/80 max-w-sm">
+              Making pharmacy services easier through prescription sharing, organized daily pill box support, and convenient medicine delivery in Rawalpindi and Islamabad.
+            </p>
+          </div>
+
+          <!-- Navigation -->
+          <div class="lg:col-span-2 flex flex-col gap-gutter-sm">
+            <h3 class="font-title text-title-md text-light-on-secondary">Navigation</h3>
+            <ul class="flex flex-col gap-gutter-xs font-body text-body-sm text-light-on-secondary/80">
+              <li><a href="#home" class="hover:text-gold transition-colors">Home</a></li>
+              <li><a href="#about" class="hover:text-gold transition-colors">About Us</a></li>
+              <li><a href="#services" class="hover:text-gold transition-colors">Our Services</a></li>
+              <li><a href="#how-it-works" class="hover:text-gold transition-colors">How It Works</a></li>
+              <li><a href="#faq" class="hover:text-gold transition-colors">FAQ</a></li>
+              <li><a href="#contact" class="hover:text-gold transition-colors">Contact</a></li>
+            </ul>
+          </div>
+
+          <!-- Services -->
+          <div class="lg:col-span-3 flex flex-col gap-gutter-sm">
+            <h3 class="font-title text-title-md text-light-on-secondary">Services</h3>
+            <ul class="flex flex-col gap-gutter-xs font-body text-body-sm text-light-on-secondary/80">
+              <li><a href="#services" class="hover:text-gold transition-colors">Online Pharmacy</a></li>
+              <li><a href="#services" class="hover:text-gold transition-colors">Prescription Sharing</a></li>
+              <li><a href="#medication-organization" class="hover:text-gold transition-colors">Daily Pill Box Organization</a></li>
+              <li><a href="#services" class="hover:text-gold transition-colors">Medicine Delivery</a></li>
+            </ul>
+          </div>
+
+          <!-- Contact & Service Areas -->
+          <div class="lg:col-span-3 flex flex-col gap-gutter-sm">
+            <h3 class="font-title text-title-md text-light-on-secondary">Contact &amp; Service Areas</h3>
+            <ul class="flex flex-col gap-gutter-xs font-body text-body-sm text-light-on-secondary/80">
+              <li>Rawalpindi &amp; Islamabad</li>
+              <li>
+                <a href="https://www.instagram.com/amirmeds20/" target="_blank" rel="noopener noreferrer" class="hover:text-gold transition-colors">
+                  Instagram: @amirmeds20
+                </a>
+              </li>
+              <li><a href="#contact" class="hover:text-gold transition-colors">Submit Prescription Request</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="pt-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-md font-body text-body-sm text-light-on-secondary/80">
+          <p class="font-label text-label-md text-light-on-secondary">AmirMeds — Your Trusted Pharmacy Partner.</p>
+          <div class="flex items-center gap-gutter-lg">
+            <button type="button" data-legal-modal="privacy" class="hover:text-gold underline-offset-4 hover:underline">Privacy Policy</button>
+            <button type="button" data-legal-modal="terms" class="hover:text-gold underline-offset-4 hover:underline">Terms and Conditions</button>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Service Detail & Legal Modal -->
+    <div id="info-modal" hidden role="dialog" aria-modal="true" aria-labelledby="info-modal-title" class="fixed inset-0 z-50 flex items-center justify-center p-gutter-md bg-royal-navy/60 backdrop-blur-sm">
+      <div class="bg-light-surface rounded-lg border border-outline max-w-lg w-full p-gutter-xl shadow-2xl flex flex-col gap-gutter-md">
+        <div class="flex items-start justify-between gap-gutter-md">
+          <h3 id="info-modal-title" class="font-headline text-headline-md text-deep-navy">Service Details</h3>
+          <button id="info-modal-close" type="button" aria-label="Close modal" class="w-9 h-9 rounded-full bg-light-surface-mint text-light-on-surface-mint hover:bg-light-primary hover:text-light-on-primary flex items-center justify-center transition-colors">
+            <i data-lucide="x" class="w-4 h-4" aria-hidden="true"></i>
+          </button>
+        </div>
+        <p id="info-modal-body" class="font-body text-body-md text-light-on-surface-alt"></p>
+        <div class="flex justify-end gap-gutter-sm pt-gutter-sm">
+          <a id="info-modal-cta" href="#contact" class="inline-flex items-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-deep-navy transition-colors">
+            <span>Request Assistance</span>
+            <i data-lucide="arrow-right" class="w-4 h-4" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      // 1. Icons
+      if (window.lucide && typeof window.lucide.createIcons === 'function') {
+        window.lucide.createIcons();
+      }
+
+      // 2. Sticky Navbar & Active Section Highlight
+      var navbar = document.getElementById('site-navbar');
+      var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-link'));
+      var trackedSections = ['home', 'about', 'services', 'how-it-works', 'contact']
+        .map(function (id) { return document.getElementById(id); })
+        .filter(Boolean);
+
+      function updateNavbarOnScroll() {
+        if (!navbar) return;
+        if (window.scrollY > 24) {
+          navbar.classList.add('nav-scrolled');
+        } else {
+          navbar.classList.remove('nav-scrolled');
+        }
+
+        var currentId = 'home';
+        var scrollPos = window.scrollY + 140;
+        for (var i = 0; i < trackedSections.length; i++) {
+          var sec = trackedSections[i];
+          if (sec.offsetTop <= scrollPos) {
+            currentId = sec.id;
+          }
+        }
+        navLinks.forEach(function (link) {
+          var target = link.getAttribute('data-nav-link');
+          if (target === currentId) {
+            link.classList.add('text-light-primary', 'border-emerald-green');
+            link.classList.remove('text-light-on-surface-alt', 'border-transparent');
+          } else {
+            link.classList.remove('text-light-primary', 'border-emerald-green');
+            link.classList.add('text-light-on-surface-alt', 'border-transparent');
+          }
+        });
+      }
+      window.addEventListener('scroll', updateNavbarOnScroll, { passive: true });
+      updateNavbarOnScroll();
+
+      // 3. Mobile Navigation Drawer
+      var mobileToggle = document.getElementById('mobile-menu-toggle');
+      var mobileDrawer = document.getElementById('mobile-nav-drawer');
+      var mobileLinks = Array.prototype.slice.call(document.querySelectorAll('.mobile-nav-link'));
+
+      function setMobileMenu(open) {
+        if (!mobileDrawer || !mobileToggle) return;
+        mobileDrawer.hidden = !open;
+        mobileToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      }
+
+      if (mobileToggle && mobileDrawer) {
+        mobileToggle.addEventListener('click', function () {
+          setMobileMenu(mobileDrawer.hidden);
+        });
+        mobileLinks.forEach(function (link) {
+          link.addEventListener('click', function () {
+            setMobileMenu(false);
+          });
+        });
+      }
+
+      // 4. Service Learn More & Legal Modals
+      var modal = document.getElementById('info-modal');
+      var modalTitle = document.getElementById('info-modal-title');
+      var modalBody = document.getElementById('info-modal-body');
+      var modalCta = document.getElementById('info-modal-cta');
+      var modalClose = document.getElementById('info-modal-close');
+
+      var modalContentMap = {
+        'online-pharmacy': {
+          title: 'Online Pharmacy',
+          body: 'Order your prescribed medicines easily without waiting in long queues. Share your requirements with our team for prompt verification and preparation.',
+          showCta: true
+        },
+        'prescription-sharing': {
+          title: 'Prescription Sharing',
+          body: 'Attach a clear photo or PDF of your valid prescription in our Contact and Order form. Our team reviews your prescription to assist with your medicine requirements.',
+          showCta: true
+        },
+        'pill-box': {
+          title: 'Daily Pill Box Organization',
+          body: 'We organize medicines into a 21-compartment weekly pill organizer (Morning, Noon, and Night for 7 days) strictly following your supplied prescription and your healthcare professional’s instructions.',
+          showCta: true
+        },
+        'medicine-delivery': {
+          title: 'Medicine Delivery',
+          body: 'AmirMeds provides convenient doorstep medicine delivery across supported areas of Rawalpindi and Islamabad.',
+          showCta: true
+        },
+        'privacy': {
+          title: 'Privacy Policy',
+          body: 'AmirMeds respects your medical privacy. Contact details and attached prescriptions are used solely to review your medicine requirements, confirm your order, and coordinate delivery within Rawalpindi and Islamabad.',
+          showCta: false
+        },
+        'terms': {
+          title: 'Terms and Conditions',
+          body: 'All medicine preparation and daily pill box organization strictly follow the supplied valid prescription and instructions from your healthcare professional. AmirMeds does not prescribe medications or alter dosages independently.',
+          showCta: false
+        }
+      };
+
+      function openModal(key) {
+        var entry = modalContentMap[key];
+        if (!entry || !modal || !modalTitle || !modalBody || !modalCta) return;
+        modalTitle.textContent = entry.title;
+        modalBody.textContent = entry.body;
+        modalCta.hidden = !entry.showCta;
+        modal.hidden = false;
+        if (modalClose) modalClose.focus();
+      }
+
+      function closeModal() {
+        if (modal) modal.hidden = true;
+      }
+
+      document.querySelectorAll('[data-service-modal]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          openModal(btn.getAttribute('data-service-modal'));
+        });
+      });
+
+      document.querySelectorAll('[data-legal-modal]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          openModal(btn.getAttribute('data-legal-modal'));
+        });
+      });
+
+      if (modalClose) modalClose.addEventListener('click', closeModal);
+      if (modalCta) modalCta.addEventListener('click', closeModal);
+      if (modal) {
+        modal.addEventListener('click', function (e) {
+          if (e.target === modal) closeModal();
+        });
+      }
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') {
+          closeModal();
+          setMobileMenu(false);
+        }
+      });
+
+      // 5. Service Area Availability Checker
+      var areaInput = document.getElementById('area-check-input');
+      var areaBtn = document.getElementById('area-check-btn');
+      var areaResult = document.getElementById('area-check-result');
+
+      if (areaInput && areaBtn && areaResult) {
+        areaBtn.addEventListener('click', function () {
+          var val = areaInput.value.trim().toLowerCase();
+          areaResult.hidden = false;
+          if (!val) {
+            areaResult.className = 'rounded-DEFAULT p-gutter-sm font-body text-body-sm bg-light-surface-alt text-error border border-error/30';
+            areaResult.textContent = 'Please enter a city or sector name to check delivery availability.';
+            return;
+          }
+          var supportedKeywords = ['rawalpindi', 'islamabad', 'bahria', 'dha', 'saddar', 'chaklala', 'satellite', 'f-6', 'f-7', 'f-8', 'f-10', 'f-11', 'g-6', 'g-7', 'g-8', 'g-9', 'g-10', 'g-11', 'g-13', 'e-11', 'i-8', 'i-10', 'gulberg'];
+          var isSupported = supportedKeywords.some(function (kw) { return val.indexOf(kw) !== -1; });
+          if (isSupported) {
+            areaResult.className = 'rounded-DEFAULT p-gutter-sm font-body text-body-sm bg-light-surface-mint text-deep-navy border border-emerald-green/30';
+            areaResult.textContent = 'Good news! AmirMeds delivers in Rawalpindi and Islamabad. Submit your request below to confirm your exact address.';
+          } else {
+            areaResult.className = 'rounded-DEFAULT p-gutter-sm font-body text-body-sm bg-light-surface-alt text-light-on-surface-alt border border-outline-variant';
+            areaResult.textContent = 'We currently serve Rawalpindi and Islamabad. If you are nearby, please message our team below to confirm availability.';
+          }
+        });
+      }
+
+      // 6. Contact & Order Form Validation + Secure Attachment Check
+      var form = document.getElementById('order-contact-form');
+      var fieldName = document.getElementById('field-name');
+      var fieldPhone = document.getElementById('field-phone');
+      var fieldEmail = document.getElementById('field-email');
+      var fieldMessage = document.getElementById('field-message');
+      var fieldFile = document.getElementById('field-prescription');
+      var clearFileBtn = document.getElementById('clear-file-btn');
+      var fileStatus = document.getElementById('file-status');
+      var formFeedback = document.getElementById('form-feedback');
+
+      var errName = document.getElementById('error-name');
+      var errPhone = document.getElementById('error-phone');
+      var errEmail = document.getElementById('error-email');
+      var errMessage = document.getElementById('error-message');
+      var errFile = document.getElementById('error-file');
+
+      var allowedTypes = ['image/jpeg', 'image/png', 'application/pdf'];
+      var maxFileBytes = 5 * 1024 * 1024;
+      var fileIsValid = true;
+
+      if (fieldFile) {
+        fieldFile.addEventListener('change', function () {
+          var file = fieldFile.files && fieldFile.files[0];
+          if (!file) {
+            fileIsValid = true;
+            if (errFile) errFile.hidden = true;
+            if (clearFileBtn) clearFileBtn.hidden = true;
+            if (fileStatus) fileStatus.textContent = 'No file selected.';
+            return;
+          }
+          var validType = allowedTypes.indexOf(file.type) !== -1 || /\.(jpe?g|png|pdf)$/i.test(file.name);
+          var validSize = file.size <= maxFileBytes;
+          if (!validType || !validSize) {
+            fileIsValid = false;
+            if (errFile) errFile.hidden = false;
+            if (clearFileBtn) clearFileBtn.hidden = false;
+            if (fileStatus) fileStatus.textContent = 'Selected file could not be accepted.';
+          } else {
+            fileIsValid = true;
+            if (errFile) errFile.hidden = true;
+            if (clearFileBtn) clearFileBtn.hidden = false;
+            if (fileStatus) fileStatus.textContent = 'Attached: ' + file.name + ' (' + Math.round(file.size / 1024) + ' KB)';
+          }
+        });
+      }
+
+      if (clearFileBtn && fieldFile) {
+        clearFileBtn.addEventListener('click', function () {
+          fieldFile.value = '';
+          fileIsValid = true;
+          if (errFile) errFile.hidden = true;
+          clearFileBtn.hidden = true;
+          if (fileStatus) fileStatus.textContent = 'No file selected.';
+        });
+      }
+
+      if (form) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          var valid = true;
+
+          var nameVal = fieldName ? fieldName.value.trim() : '';
+          var phoneVal = fieldPhone ? fieldPhone.value.trim() : '';
+          var emailVal = fieldEmail ? fieldEmail.value.trim() : '';
+          var msgVal = fieldMessage ? fieldMessage.value.trim() : '';
+
+          if (!nameVal) {
+            valid = false;
+            if (errName) errName.hidden = false;
+            if (fieldName) fieldName.setAttribute('aria-invalid', 'true');
+          } else {
+            if (errName) errName.hidden = true;
+            if (fieldName) fieldName.removeAttribute('aria-invalid');
+          }
+
+          var digits = phoneVal.replace(/\D/g, '');
+          if (digits.length < 10) {
+            valid = false;
+            if (errPhone) errPhone.hidden = false;
+            if (fieldPhone) fieldPhone.setAttribute('aria-invalid', 'true');
+          } else {
+            if (errPhone) errPhone.hidden = true;
+            if (fieldPhone) fieldPhone.removeAttribute('aria-invalid');
+          }
+
+          if (emailVal && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailVal)) {
+            valid = false;
+            if (errEmail) errEmail.hidden = false;
+            if (fieldEmail) fieldEmail.setAttribute('aria-invalid', 'true');
+          } else {
+            if (errEmail) errEmail.hidden = true;
+            if (fieldEmail) fieldEmail.removeAttribute('aria-invalid');
+          }
+
+          if (!msgVal) {
+            valid = false;
+            if (errMessage) errMessage.hidden = false;
+            if (fieldMessage) fieldMessage.setAttribute('aria-invalid', 'true');
+          } else {
+            if (errMessage) errMessage.hidden = true;
+            if (fieldMessage) fieldMessage.removeAttribute('aria-invalid');
+          }
+
+          if (!fileIsValid) {
+            valid = false;
+          }
+
+          if (!formFeedback) return;
+          formFeedback.hidden = false;
+
+          if (!valid) {
+            formFeedback.className = 'rounded-md p-gutter-md font-body text-body-sm bg-light-surface text-error border border-error/40';
+            formFeedback.textContent = 'Please review the highlighted fields above before submitting your request.';
+            return;
+          }
+
+          var attachedFile = fieldFile && fieldFile.files && fieldFile.files[0] ? fieldFile.files[0].name : '';
+          var summaryLines = [
+            'AmirMeds Order / Inquiry',
+            'Full Name: ' + nameVal,
+            'Phone Number: ' + phoneVal
+          ];
+          if (emailVal) {
+            summaryLines.push('Email: ' + emailVal);
+          }
+          summaryLines.push('Message: ' + msgVal);
+          if (attachedFile) {
+            summaryLines.push('Prescription File: ' + attachedFile + ' (please attach this file in your Instagram DM)');
+          }
+          var copyPayload = summaryLines.join('\n');
+
+          formFeedback.className = 'rounded-md p-gutter-lg font-body text-body-sm bg-light-surface-mint text-deep-navy border border-emerald-green/40 flex flex-col gap-gutter-md';
+          formFeedback.innerHTML = '';
+
+          var heading = document.createElement('p');
+          heading.className = 'font-title text-title-md text-deep-navy';
+          heading.textContent = 'Please DM this info on Instagram to complete your request:';
+          formFeedback.appendChild(heading);
+
+          var previewBox = document.createElement('pre');
+          previewBox.className = 'whitespace-pre-wrap break-words rounded-DEFAULT bg-light-surface border border-outline p-gutter-md font-body text-body-sm text-light-on-surface-alt';
+          previewBox.textContent = copyPayload;
+          formFeedback.appendChild(previewBox);
+
+          var actionRow = document.createElement('div');
+          actionRow.className = 'flex flex-wrap items-center gap-gutter-sm';
+
+          var copyBtn = document.createElement('button');
+          copyBtn.id = 'copy-dm-info-btn';
+          copyBtn.type = 'button';
+          copyBtn.className = 'inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-md hover:bg-deep-navy focus-visible:outline focus-visible:outline-2 focus-visible:outline-emerald-green transition-colors duration-state-change';
+          copyBtn.textContent = 'Copy Info to Clipboard';
+
+          var copyStatus = document.createElement('span');
+          copyStatus.id = 'copy-dm-status';
+          copyStatus.setAttribute('aria-live', 'polite');
+          copyStatus.className = 'font-label text-label-sm text-light-primary';
+
+          function fallbackCopy(text) {
+            var ta = document.createElement('textarea');
+            ta.value = text;
+            ta.setAttribute('readonly', '');
+            ta.style.position = 'fixed';
+            ta.style.top = '-9999px';
+            ta.style.left = '-9999px';
+            document.body.appendChild(ta);
+            ta.select();
+            ta.setSelectionRange(0, text.length);
+            var ok = false;
+            try {
+              ok = document.execCommand('copy');
+            } catch (err) {
+              ok = false;
+            }
+            document.body.removeChild(ta);
+            return ok;
+          }
+
+          copyBtn.addEventListener('click', function () {
+            function markCopied() {
+              copyBtn.textContent = 'Copied to Clipboard!';
+              copyStatus.textContent = 'All details copied. Paste into Instagram DM.';
+              setTimeout(function () {
+                copyBtn.textContent = 'Copy Info to Clipboard';
+              }, 2500);
+            }
+
+            if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+              navigator.clipboard.writeText(copyPayload).then(markCopied).catch(function () {
+                if (fallbackCopy(copyPayload)) {
+                  markCopied();
+                } else {
+                  copyStatus.textContent = 'Unable to auto-copy. Please select and copy the text above.';
+                }
+              });
+            } else if (fallbackCopy(copyPayload)) {
+              markCopied();
+            } else {
+              copyStatus.textContent = 'Unable to auto-copy. Please select and copy the text above.';
+            }
+          });
+
+          var igLink = document.createElement('a');
+          igLink.href = 'https://www.instagram.com/amirmeds20/';
+          igLink.target = '_blank';
+          igLink.rel = 'noopener noreferrer';
+          igLink.className = 'inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-gutter-sm rounded-full bg-light-surface text-deep-navy border border-outline-variant font-label text-label-md hover:border-emerald-green hover:bg-light-surface-alt focus-visible:outline focus-visible:outline-2 focus-visible:outline-emerald-green transition-colors duration-state-change';
+          igLink.textContent = 'DM on Instagram (@amirmeds20)';
+
+          actionRow.appendChild(copyBtn);
+          actionRow.appendChild(igLink);
+          formFeedback.appendChild(actionRow);
+          formFeedback.appendChild(copyStatus);
+        });
+      }
+
+      // 7. GSAP & ScrollTrigger Initialization (after complete page & font load)
+      function initializeAnimations() {
+        if (window.__amirMedsAnimationsInitialized) return;
+        window.__amirMedsAnimationsInitialized = true;
+
+        var prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (prefersReduced || !window.gsap || !window.ScrollTrigger) return;
+
+        gsap.registerPlugin(ScrollTrigger);
+
+        // Hero entrance (uses fromTo with clearProps so content never remains hidden)
+        gsap.fromTo('.hero-eyebrow', { y: 14, opacity: 0 }, { y: 0, opacity: 1, duration: 0.45, ease: 'power2.out', clearProps: 'transform,opacity' });
+        gsap.fromTo('.hero-title', { y: 20, opacity: 0 }, { y: 0, opacity: 1, duration: 0.55, delay: 0.08, ease: 'power2.out', clearProps: 'transform,opacity' });
+        gsap.fromTo('.hero-desc', { y: 16, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, delay: 0.16, ease: 'power2.out', clearProps: 'transform,opacity' });
+        gsap.fromTo('.hero-ctas', { y: 14, opacity: 0 }, { y: 0, opacity: 1, duration: 0.45, delay: 0.24, ease: 'power2.out', clearProps: 'transform,opacity' });
+        gsap.fromTo('.hero-image-wrap', { scale: 0.97, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.65, delay: 0.15, ease: 'power2.out', clearProps: 'transform,opacity' });
+
+        // Gentle floating background elements
+        gsap.to('.float-slow', { y: -10, duration: 3.6, repeat: -1, yoyo: true, ease: 'sine.inOut' });
+        gsap.to('.float-medium', { y: 8, duration: 2.8, repeat: -1, yoyo: true, ease: 'sine.inOut' });
+
+        // Section reveals
+        document.querySelectorAll('.reveal-up').forEach(function (el) {
+          gsap.fromTo(el,
+            { y: 20, opacity: 0 },
+            {
+              y: 0,
+              opacity: 1,
+              duration: 0.55,
+              ease: 'power2.out',
+              clearProps: 'transform,opacity',
+              scrollTrigger: {
+                trigger: el,
+                start: 'top 88%',
+                once: true
+              }
+            }
+          );
+        });
+
+        // Staggered card groups
+        document.querySelectorAll('.stagger-cards').forEach(function (group) {
+          var cards = group.querySelectorAll('.stagger-card');
+          if (!cards.length) return;
+          gsap.fromTo(cards,
+            { y: 18, opacity: 0 },
+            {
+              y: 0,
+              opacity: 1,
+              duration: 0.45,
+              stagger: 0.08,
+              ease: 'power2.out',
+              clearProps: 'transform,opacity',
+              scrollTrigger: {
+                trigger: group,
+                start: 'top 88%',
+                once: true
+              }
+            }
+          );
+        });
+
+        if (document.fonts && document.fonts.ready) {
+          document.fonts.ready.then(function () {
+            ScrollTrigger.refresh();
+          });
+        } else {
+          ScrollTrigger.refresh();
+        }
+      }
+
+      function waitForPageLoad() {
+        if (document.readyState === 'complete') {
+          initializeAnimations();
+        } else {
+          window.addEventListener('load', initializeAnimations, { once: true });
+        }
+      }
+
+      waitForPageLoad();
+    })();
+  </script>
+
+
+</body></html>
